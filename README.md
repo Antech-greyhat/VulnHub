@@ -313,6 +313,16 @@ There are 91 flags across the tracks below.
 | HASH-xx | [Hash identification and cracking](hash-practice/README.md) | 5 | Easy to Easy-Medium |
 | B64-xx | [Base64 encoding and decoding](base64-practice/README.md) | 2 | Easy |
 
+| Challenges | Where to solve after setup | Offline submission with `./labctl submit ID` |
+| ---------- | -------------------------- | -------------------------------------------- |
+| FM-xx, OSINT-xx, F-xx, STEG-xx | Offline with the checkout and local tools | Yes |
+| HASH-xx | Offline with John the Ripper Jumbo and `rockyou.txt` | Yes |
+| B64-xx | Offline with the local `base64` command | Yes |
+| FO-xx, LD-xx, NM-xx | Offline with the local Docker labs and built images | Yes |
+| P1-xx, P2-xx, P3-xx, P4-xx, P5-01, P5-04, P5B-xx, P5D-xx, BF-xx, WEB-xx, SE-xx | Offline with the local portal and Docker Compose services | Yes |
+| P5-02 | Offline with the repository's Git history available locally | Yes |
+| P5-03 | Online for live advisory lookup with `./labctl audit` | Yes |
+
 For the yearbook challenge, run `./labctl start` and open
 `http://127.0.0.1:8080/robots.txt`. Follow the yearbook entry and submit
 the handover receipt with `./labctl submit WEB-01`.
