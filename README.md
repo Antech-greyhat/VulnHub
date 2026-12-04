@@ -6,7 +6,7 @@
   <img alt="Bash CLI" src="https://img.shields.io/badge/CLI-Bash-4EAA25?logo=gnubash&logoColor=white">
   <img alt="Docker Compose" src="https://img.shields.io/badge/docker-compose-2496ED?logo=docker&logoColor=white">
   <img alt="OWASP Top 10 2025" src="https://img.shields.io/badge/OWASP-Top%2010%3A2025-000000?logo=owasp&logoColor=white">
-  <img alt="89 flags" src="https://img.shields.io/badge/flags-89-e3b341">
+  <img alt="91 flags" src="https://img.shields.io/badge/flags-91-e3b341">
   <img alt="Kali ready" src="https://img.shields.io/badge/kali-ready-557C94?logo=kalilinux&logoColor=white">
   <img alt="Vulnerable by design" src="https://img.shields.io/badge/vulnerable-by%20design-b91c1c">
   <img alt="Python 3.12" src="https://img.shields.io/badge/python-3.12-3776AB?logo=python&logoColor=white">
@@ -288,7 +288,7 @@ How scoring works:
 
 ## The challenges
 
-There are 89 flags across the tracks below.
+There are 91 flags across the tracks below.
 `SCOREBOARD.md` has the per-phase breakdown.
 
 | Stages | Theme | Count | Difficulty |
@@ -311,6 +311,7 @@ There are 89 flags across the tracks below.
 | F-xx | Forensics (logs, email, checksums, images, GIF, audio, video) | 10 | Easy to Medium |
 | STEG-xx | Media club steganography | 3 | Easy |
 | HASH-xx | [Hash identification and cracking](hash-practice/README.md) | 5 | Easy to Easy-Medium |
+| B64-xx | [Base64 encoding and decoding](base64-practice/README.md) | 2 | Easy |
 
 For the yearbook challenge, run `./labctl start` and open
 `http://127.0.0.1:8080/robots.txt`. Follow the yearbook entry and submit

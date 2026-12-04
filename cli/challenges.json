@@ -17,7 +17,8 @@
     {"id": "OSINT", "title": "Open-source intelligence (OSINT)"},
     {"id": "F", "title": "Forensics"},
     {"id": "STEG", "title": "Steganography"},
-    {"id": "HASH", "title": "Hash identification and cracking"}
+    {"id": "HASH", "title": "Hash identification and cracking"},
+    {"id": "B64", "title": "Base64 encoding and decoding"}
   ],
   "challenges": {
     "FM-01": {"title": "Read and combine", "hint": "Read the two parts in order. A missing final newline affects how concatenation joins them.", "evidence": "linux-files/README.md"},
@@ -108,6 +109,8 @@
     "HASH-02": {"title": "The computer club's drawer B", "hint": "Use the number of hex characters to choose among the formats used in this lab.", "evidence": "hash-practice/evidence/drawer-b.txt"},
     "HASH-03": {"title": "The computer club's drawer C", "hint": "Two hex characters represent one byte. Compare the digest length with the candidate formats.", "evidence": "hash-practice/evidence/drawer-c.txt"},
     "HASH-04": {"title": "The computer club's drawer D", "hint": "Compare this long hex digest with the other drawers before setting John's format.", "evidence": "hash-practice/evidence/drawer-d.txt"},
-    "HASH-05": {"title": "The computer club's drawer E", "hint": "Match the leading dollar-sign prefix in the format table. Include the salt and checksum when loading this record into John.", "evidence": "hash-practice/evidence/drawer-e.txt"}
+    "HASH-05": {"title": "The computer club's drawer E", "hint": "Match the leading dollar-sign prefix in the format table. Include the salt and checksum when loading this record into John.", "evidence": "hash-practice/evidence/drawer-e.txt"},
+    "B64-01": {"title": "Decode the print-room pickup slip", "hint": "Run base64 --decode on the saved slip and use the pickup code as the body of the flag.", "evidence": "base64-practice/evidence/pickup-slip.b64"},
+    "B64-02": {"title": "Encode the print-room dispatch tag", "hint": "Use printf '%s' to encode just the tag text. Match the result in the dispatch log and use its receipt code. See base64-practice/README.md.", "evidence": "base64-practice/evidence/dispatch-tag.txt"}
   }
 }
